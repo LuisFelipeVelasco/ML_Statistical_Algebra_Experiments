@@ -1,8 +1,8 @@
-# ML_Statistical_Algebra_Experiments
+# ml-math-lab
 
 A collection of hands-on experiments at the intersection of **machine learning, statistics, and linear algebra**. The goal of this repository is to learn by building: each experiment takes a concept, implements it with basic tools (mostly NumPy and native Python), and tests it on real or simple datasets to see how it behaves in practice.
 
-<img width="100%"  alt="Animation" src="Media/animation.gif" />
+<img width="100%"  alt="Animation" src="media/animation.gif" />
 
 ## Purpose
 
